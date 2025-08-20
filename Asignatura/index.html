@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta futbol chileno</title>
+</head>
+<body>
+    <div>
+            <form action="respuesta.php" method="post">
+            <h1>Encuesta futbol chileno</h1>
+            <label for="">Ingrese su equipo favorito</label>
+            <input type="text" name="equipo" required> 
+        <table>
+            <tr>
+                <td>Fecha de partido</td>
+                <td></td>
+                <td>Puntaje(GANADOR-EMPATADO-PERDIDO)</td>
+            </tr>
+
+            <tr>
+                <td>Fecha 1</td>
+                <td></td>
+                <td><input type="number" name="p1" required></td>
+            </tr>
+
+            <tr>
+                <td>Fecha 2</td>
+                <td></td>
+                <td><input type="number" name="p2" required></td>
+            </tr>
+
+            <tr>
+                <td>Fecha 3</td>
+                <td></td>
+                <td><input type="number" name="p3" required></td>
+            </tr>
+
+            <tr>
+                <td>Fecha 4</td>
+                <td></td>
+                <td><input type="number" name="p4" required></td>
+            </tr>
+
+            <tr>
+                <td>Fecha 5</td>
+                <td></td>
+                <td><input type="number" name="p5" required></td>
+            </tr>
+        </table>
+
+        <div>
+            <p>1.¿Cual es tu equipo favorito en Chile?</p>
+            <input type="radio" name="e1" value="U de Chile" required>U de Chile <br>
+            <input type="radio" name="e1" value="Coquimbo Unido">Coquimbo Unido <br>
+            <input type="radio" name="e1" value="La Serena">La Serena <br>
+        </div>
+
+        <div>
+            <p>2.¿Cual es tu equipo favorito de Argentina?</p>
+            <input type="radio" name="e2" value="Boca jr" required>Boca jr <br>
+            <input type="radio" name="e2" value="Independiente">Independiente <br>
+            <input type="radio" name="e2" value="Huracan">Huracan <br>
+        </div>
+
+        <input type="submit" value="Enviar datos">
+
+
+        </form>
+    </div>
+</body>
+</html>
